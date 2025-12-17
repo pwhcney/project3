@@ -1,0 +1,5 @@
+{
+  "name": "TubeRec: Vector-Based Recommendations",
+  "description": "A YouTube video recommendation system demonstrating Cosine Similarity and Vector Normalization algorithms. Users adjust preference weights to find the best matching videos from a dataset of 200 items.",
+  "requestFramePermissions": []
+}
